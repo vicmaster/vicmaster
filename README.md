@@ -16,11 +16,11 @@ Get it in paperback and Kindle on [Amazon](https://www.amazon.com/dp/1809316561)
 ### ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [verderer 0.11: the rule your agent obeys that buys nothing](https://victorvelazquez.dev/blog/verderer-0-11-the-rule-your-agent-obeys-that-buys-nothing/) · 2026-12-11
 - [framesmith 2.7: design with one AI, let the other judge](https://victorvelazquez.dev/blog/framesmith-2-7-design-with-one-ai-let-the-other-judge/) · 2026-12-08
 - [framesmith 2.5 and 2.6: it scored its own viewer 100](https://victorvelazquez.dev/blog/framesmith-2-6-it-scored-its-own-viewer-100/) · 2026-12-01
 - [Software factory or agent team? Two questions decide it](https://victorvelazquez.dev/blog/software-factory-or-agent-team/) · 2026-11-19
 - [framesmith 2.4: a phone is not a narrow web page](https://victorvelazquez.dev/blog/framesmith-2-4-a-phone-is-not-a-narrow-web-page/) · 2026-11-05
-- [How I&#39;d build our 2008 negotiating agents in 2026](https://victorvelazquez.dev/blog/how-id-build-our-2008-negotiating-agents-in-2026/) · 2026-11-04
 
 <!-- BLOG-POST-LIST:END -->
 
