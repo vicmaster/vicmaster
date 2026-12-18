@@ -2,11 +2,6 @@
 
 I've been working on web development for many years, I'm a Chief Operating Officer at [MagmaLabs](https://www.magmalabs.io/).
 
-I love building software for [MagmaLabs](https://www.magmalabs.io/), [writing](https://blog.magmalabs.io/author/victor-velazquez), [speaking](https://speakerdeck.com/vicmaster), [on air](https://www.dia30.mx/), and [building communities](https://twitter.com/webdevtalksmx).
-My favorite tools are Ruby on Rails and AI, I also like dancing, playing music, traveling, photography, and currently learning about music production [My Music](https://soundcloud.com/zazvick).
-
-:sparkles: I share technology [@zazvick](https://twitter.com/zazvick). Sometimes I share memes :nerd_face: 
-
 ### 📖 New: I wrote a book
 
 **[The Agentic Engineer](https://www.amazon.com/dp/1809316561):** twelve durable principles for building production systems with LLMs in the loop, each one anchored to a real incident. The [appendix](https://github.com/vicmaster/the-agentic-engineer-appendix) with 40 war stories is free.
