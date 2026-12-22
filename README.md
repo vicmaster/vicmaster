@@ -4,9 +4,9 @@ I've been working on web development for many years, I'm a Chief Operating Offic
 
 ### 📖 New: I wrote a book
 
-**[The Agentic Engineer](https://www.amazon.com/dp/1809316561):** twelve durable principles for building production systems with LLMs in the loop, each one anchored to a real incident. The [appendix](https://github.com/vicmaster/the-agentic-engineer-appendix) with 40 war stories is free.
+**[The Agentic Engineer](https://victorvelazquez.dev/book/):** twelve durable principles for building production systems with LLMs in the loop, each one anchored to a real incident. The [appendix](https://github.com/vicmaster/the-agentic-engineer-appendix) with 40 war stories is free.
 
-Get it in paperback and Kindle on [Amazon](https://www.amazon.com/dp/1809316561), as an eBook on [Packt](https://www.packtpub.com/en-us/product/the-agentic-engineer-9781809316554), or DRM-free on [Leanpub](https://leanpub.com/theagenticengineer).
+Get it as an eBook on [Packt](https://www.packtpub.com/en-us/product/the-agentic-engineer-9781811282007), or DRM-free on [Leanpub](https://leanpub.com/theagenticengineer). A corrected Amazon edition is coming soon.
 
 ### ✍️ Latest posts
 
@@ -23,7 +23,7 @@ More on [victorvelazquez.dev](https://victorvelazquez.dev) · [RSS](https://vict
 
 ### Projects:
 
-* 📖 [The Agentic Engineer](https://www.amazon.com/dp/1809316561) - My book on building production systems with LLMs in the loop. Durable principles anchored to real incidents, plus a free appendix of 40 war stories. On [Amazon](https://www.amazon.com/dp/1809316561), [Packt](https://www.packtpub.com/en-us/product/the-agentic-engineer-9781809316554) and [Leanpub](https://leanpub.com/theagenticengineer).
+* 📖 [The Agentic Engineer](https://victorvelazquez.dev/book/) - My book on building production systems with LLMs in the loop. Durable principles anchored to real incidents, plus a free appendix of 40 war stories. On [Packt](https://www.packtpub.com/en-us/product/the-agentic-engineer-9781811282007) and [Leanpub](https://leanpub.com/theagenticengineer).
 
 * ⚡ [Coide](https://github.com/vicmaster/coide) - A desktop GUI client for Claude Code that wraps the CLI you already use — same account, same subscription, no API key needed.
 * 🏪 [Coide Flows Marketplace](https://github.com/vicmaster/coide-flows-marketplace) - Community-shared workflows for [Coide](https://github.com/vicmaster/coide) — the desktop GUI for Claude Code.
